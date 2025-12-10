@@ -1,0 +1,2978 @@
+[
+  {
+    "id": "p1",
+    "name": "Heinrich Klaasen",
+    "base": 2.0,
+    "country": "South Africa",
+    "prevTeam": "SRH",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p2",
+    "name": "Sanju Samson",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p3",
+    "name": "Jitesh Sharma",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "PBKS",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p4",
+    "name": "Rishabh Pant",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p5",
+    "name": "Josh Inglis",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p6",
+    "name": "KL Rahul",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p7",
+    "name": "Ishan Kishan",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p8",
+    "name": "Philip Salt",
+    "base": 1.5,
+    "country": "England",
+    "prevTeam": "DC",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p9",
+    "name": "Mahendra Singh Dhoni",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p10",
+    "name": "Tristan Stubbs",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "MI",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p11",
+    "name": "K.S. Bharat",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "GT",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p12",
+    "name": "Jos Buttler",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "RR",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p13",
+    "name": "Kusal Mendis",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p14",
+    "name": "Nicholas Pooran",
+    "base": 2.0,
+    "country": "West Indies",
+    "prevTeam": "LSG",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p15",
+    "name": "Ish Sodhi",
+    "base": 0.75,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p16",
+    "name": "Ravi Bishnoi",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "Bowler"
+  },
+  {
+    "id": "p17",
+    "name": "Mohammad Waqar Salamkheil",
+    "base": 0.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p18",
+    "name": "Tabraiz Shamsi",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p19",
+    "name": "Rashid Khan",
+    "base": 2.0,
+    "country": "Afghanistan",
+    "prevTeam": "GT",
+    "role": "Bowler"
+  },
+  {
+    "id": "p20",
+    "name": "Ravindra Jadeja",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p21",
+    "name": "Mujeeb Rahman",
+    "base": 2.0,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p22",
+    "name": "Akeal Hosein",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "SRH",
+    "role": "Bowler"
+  },
+  {
+    "id": "p23",
+    "name": "Adil Rashid",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "SRH",
+    "role": "Bowler"
+  },
+  {
+    "id": "p24",
+    "name": "Travis Head",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p25",
+    "name": "Aiden Markram",
+    "base": 2.0,
+    "country": "South Africa",
+    "prevTeam": "SRH",
+    "role": "Batsman"
+  },
+  {
+    "id": "p26",
+    "name": "Suryakumar Yadav",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p27",
+    "name": "Rovman Powell",
+    "base": 1.0,
+    "country": "West Indies",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p28",
+    "name": "Manish Pandey",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p29",
+    "name": "Harry Brook",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "SRH",
+    "role": "Batsman"
+  },
+  {
+    "id": "p30",
+    "name": "Karun Nair",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "Batsman"
+  },
+  {
+    "id": "p31",
+    "name": "Tilak Varma",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p32",
+    "name": "Rohit Sharma",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p33",
+    "name": "Faf du Plessis",
+    "base": 2.0,
+    "country": "South Africa",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p34",
+    "name": "Shreyas Iyer",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "KKR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p35",
+    "name": "Devon Conway",
+    "base": 2.0,
+    "country": "New Zealand",
+    "prevTeam": "CSK",
+    "role": "Batsman"
+  },
+  {
+    "id": "p36",
+    "name": "Yashasvi Jaiswal",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p37",
+    "name": "Ruturaj Gaikwad",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "Batsman"
+  },
+  {
+    "id": "p38",
+    "name": "Steve Smith",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p39",
+    "name": "Rilee Rossouw",
+    "base": 2.0,
+    "country": "South Africa",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p40",
+    "name": "David Warner",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p41",
+    "name": "Rinku Singh",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "KKR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p42",
+    "name": "Shikhar Dhawan",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "PBKS",
+    "role": "Batsman"
+  },
+  {
+    "id": "p43",
+    "name": "Shubman Gill",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "GT",
+    "role": "Batsman"
+  },
+  {
+    "id": "p44",
+    "name": "Virat Kohli",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p45",
+    "name": "Glenn Maxwell",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "RCB",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p46",
+    "name": "Harshal Patel",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p47",
+    "name": "Sam Curran",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "PBKS",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p48",
+    "name": "Hardik Pandya",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p49",
+    "name": "Rahul Tewatia",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "GT",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p50",
+    "name": "Wanindu Hasaranga",
+    "base": 1.5,
+    "country": "Sri Lanka",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p51",
+    "name": "Andre Russell",
+    "base": 2.0,
+    "country": "West Indies",
+    "prevTeam": "KKR",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p52",
+    "name": "Shivam Dube",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p53",
+    "name": "Rachin Ravindra",
+    "base": 0.5,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p54",
+    "name": "Moeen Ali",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "CSK",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p55",
+    "name": "Chris Woakes",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p56",
+    "name": "Shardul Thakur",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "KKR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p57",
+    "name": "Pat Cummins",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p58",
+    "name": "Gerald Coetzee",
+    "base": 2.0,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p59",
+    "name": "Azmatullah Omarzai",
+    "base": 0.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p60",
+    "name": "Daryl Mitchell",
+    "base": 1.0,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p61",
+    "name": "Axar Patel",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "Allrounder"
+  },
+  {
+    "id": "p62",
+    "name": "Jasprit Bumrah",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Bowler"
+  },
+  {
+    "id": "p63",
+    "name": "Matheesha Pathirana",
+    "base": 2.0,
+    "country": "Sri Lanka",
+    "prevTeam": "CSK",
+    "role": "Bowler"
+  },
+  {
+    "id": "p64",
+    "name": "Bhuvneshwar Kumar",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "SRH",
+    "role": "Bowler"
+  },
+  {
+    "id": "p65",
+    "name": "Deepak Chahar",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "Bowler"
+  },
+  {
+    "id": "p66",
+    "name": "Mohammed Siraj",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "RCB",
+    "role": "Bowler"
+  },
+  {
+    "id": "p67",
+    "name": "Umesh Yadav",
+    "base": 2.0,
+    "country": "India",
+    "prevTeam": "KKR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p68",
+    "name": "Alzarri Joseph",
+    "base": 1.0,
+    "country": "West Indies",
+    "prevTeam": "GT",
+    "role": "Bowler"
+  },
+  {
+    "id": "p69",
+    "name": "Mitchell Starc",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p70",
+    "name": "Jaydev Unadkat",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "Bowler"
+  },
+  {
+    "id": "p71",
+    "name": "Josh Hazlewood",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "RCB",
+    "role": "Bowler"
+  },
+  {
+    "id": "p72",
+    "name": "Lockie Ferguson",
+    "base": 2.0,
+    "country": "New Zealand",
+    "prevTeam": "KKR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p73",
+    "name": "Shivam Mavi",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "GT",
+    "role": "Bowler"
+  },
+  {
+    "id": "p74",
+    "name": "Dilshan Madushanka",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p75",
+    "name": "Chetan Sakariya",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "Bowler"
+  },
+  {
+    "id": "p76",
+    "name": "Manan Vohra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "Batsman"
+  },
+  {
+    "id": "p77",
+    "name": "Shubham Dubey",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p78",
+    "name": "Saurav Chuahan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p79",
+    "name": "Priyansh Arya",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p80",
+    "name": "Angkrish Raghuvanshi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p81",
+    "name": "Rohan Kunnummal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p82",
+    "name": "Sameer Rizvi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p83",
+    "name": "Ramandeep Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p84",
+    "name": "Mohd. Arshad Khan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p85",
+    "name": "Atit Sheth",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p86",
+    "name": "Hrithik Shokeen",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p87",
+    "name": "Shahrukh Khan",
+    "base": 0.4,
+    "country": "India",
+    "prevTeam": "PBKS",
+    "role": "Batsman"
+  },
+  {
+    "id": "p88",
+    "name": "Raj Angad Bawa",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "PBKS",
+    "role": "Batsman"
+  },
+  {
+    "id": "p89",
+    "name": "Arshin Kulkarni",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p90",
+    "name": "Sarfaraz Khan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p91",
+    "name": "Vivrant Sharma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "SRH",
+    "role": "Batsman"
+  },
+  {
+    "id": "p92",
+    "name": "Kumar Kushagra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p93",
+    "name": "Tom Kohler-Cadmore",
+    "base": 0.4,
+    "country": "England",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p94",
+    "name": "Vishnu Solanki",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p95",
+    "name": "Ricky Bhui",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p96",
+    "name": "Urvil Patel",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "GT",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p97",
+    "name": "Kuldip Yadav",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p98",
+    "name": "Sushant Mishra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p99",
+    "name": "Yash Dayal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "GT",
+    "role": "Bowler"
+  },
+  {
+    "id": "p100",
+    "name": "Rasikh Dar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p101",
+    "name": "Akash Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "Bowler"
+  },
+  {
+    "id": "p102",
+    "name": "Ishan Porel",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p103",
+    "name": "Kartik Tyagi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "SRH",
+    "role": "Bowler"
+  },
+  {
+    "id": "p104",
+    "name": "Pulkit Narang",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p105",
+    "name": "Shreyas Gopal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p106",
+    "name": "Shiva Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p107",
+    "name": "Murgan Ashwin",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p108",
+    "name": "M. Siddharth",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p109",
+    "name": "Manav Suthar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p110",
+    "name": "Mark Chapman",
+    "base": 0.5,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p111",
+    "name": "Samuel Hain",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p112",
+    "name": "Reeza Hendricks",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p113",
+    "name": "James Vince",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p114",
+    "name": "Alick Athanaze",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p115",
+    "name": "Colin Munro",
+    "base": 1.5,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p116",
+    "name": "Finn Allen",
+    "base": 0.75,
+    "country": "New Zealand",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p117",
+    "name": "Sherfane Rutherford",
+    "base": 1.5,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p118",
+    "name": "Najibullah Zadran",
+    "base": 0.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p119",
+    "name": "Rassie Van Der Dussen",
+    "base": 2.0,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p120",
+    "name": "Ashton Turner",
+    "base": 1.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p121",
+    "name": "Ibrahim Zadran",
+    "base": 0.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p122",
+    "name": "Brandon King",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p123",
+    "name": "Matthew Short",
+    "base": 0.5,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p124",
+    "name": "Mohammad Nabi",
+    "base": 1.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p125",
+    "name": "Jamie Overton",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p126",
+    "name": "Keemo Paul",
+    "base": 0.75,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p127",
+    "name": "George Linde",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p128",
+    "name": "Qais Ahamad",
+    "base": 0.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p129",
+    "name": "Daniel Sams",
+    "base": 1.5,
+    "country": "Australia",
+    "prevTeam": "LSG",
+    "role": "Batsman"
+  },
+  {
+    "id": "p130",
+    "name": "Ben Cutting",
+    "base": 0.5,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p131",
+    "name": "Dwaine Pretorius",
+    "base": 1.0,
+    "country": "South Africa",
+    "prevTeam": "CSK",
+    "role": "Batsman"
+  },
+  {
+    "id": "p132",
+    "name": "Rehan Ahmed",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p133",
+    "name": "Wesley Agar",
+    "base": 0.5,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p134",
+    "name": "Dasun Shanaka",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "GT",
+    "role": "Batsman"
+  },
+  {
+    "id": "p135",
+    "name": "Charith Asalanka",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p136",
+    "name": "James Neesham",
+    "base": 1.5,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p137",
+    "name": "Jason Holder",
+    "base": 1.5,
+    "country": "West Indies",
+    "prevTeam": "RR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p138",
+    "name": "Michael Bracewell",
+    "base": 1.0,
+    "country": "New Zealand",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p139",
+    "name": "Odean Smith",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "GT",
+    "role": "Batsman"
+  },
+  {
+    "id": "p140",
+    "name": "Ashton Agar",
+    "base": 1.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p141",
+    "name": "Wiaan Mulder",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p142",
+    "name": "Sean Abbott",
+    "base": 2.0,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p143",
+    "name": "Keshav Maharaj",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p144",
+    "name": "David Willey",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "RCB",
+    "role": "Batsman"
+  },
+  {
+    "id": "p145",
+    "name": "Hanuma Vihari",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p146",
+    "name": "Tom Curran",
+    "base": 1.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p147",
+    "name": "Brydon Carse",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p148",
+    "name": "George Garton",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p149",
+    "name": "Matthew Forde",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p150",
+    "name": "Fabian Allen",
+    "base": 0.75,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p151",
+    "name": "Shai Hope",
+    "base": 0.75,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p152",
+    "name": "Ben Duckett",
+    "base": 2.0,
+    "country": "England",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p153",
+    "name": "Sam Billings",
+    "base": 1.0,
+    "country": "England",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p154",
+    "name": "Johnson Charles",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p155",
+    "name": "Obed Mccoy",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "RR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p156",
+    "name": "Blessing Muzarabani",
+    "base": 0.5,
+    "country": "Zimbabwe",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p157",
+    "name": "Gus Atkinson",
+    "base": 1.0,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p158",
+    "name": "Olly Stone",
+    "base": 0.75,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p159",
+    "name": "Lizaad Williams",
+    "base": 0.5,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p160",
+    "name": "Billy Stanlake",
+    "base": 0.75,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p161",
+    "name": "Mustafizur Rahman",
+    "base": 2.0,
+    "country": "Bangladesh",
+    "prevTeam": "DC",
+    "role": "Bowler"
+  },
+  {
+    "id": "p162",
+    "name": "Barinder Sran",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p163",
+    "name": "Tim Southee",
+    "base": 1.5,
+    "country": "New Zealand",
+    "prevTeam": "KKR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p164",
+    "name": "Sandeep Warrier",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Bowler"
+  },
+  {
+    "id": "p165",
+    "name": "Adam Milne",
+    "base": 1.0,
+    "country": "New Zealand",
+    "prevTeam": "CSK",
+    "role": "Bowler"
+  },
+  {
+    "id": "p166",
+    "name": "Ollie Robinson",
+    "base": 0.75,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p167",
+    "name": "Dushmanta Chameera",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p168",
+    "name": "Taskin Ahmed",
+    "base": 0.75,
+    "country": "Bangladesh",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p169",
+    "name": "Jhye Richardson",
+    "base": 1.5,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p170",
+    "name": "George Scrimshaw",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p171",
+    "name": "Spencer Johnson",
+    "base": 0.5,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p172",
+    "name": "Nuwan Thushara",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p173",
+    "name": "Wayne Parnell",
+    "base": 1.0,
+    "country": "South Africa",
+    "prevTeam": "RCB",
+    "role": "Bowler"
+  },
+  {
+    "id": "p174",
+    "name": "Oshane Thomas",
+    "base": 0.5,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p175",
+    "name": "Richard Ngarava",
+    "base": 0.5,
+    "country": "Zimbabwe",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p176",
+    "name": "Lance Morris",
+    "base": 0.75,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p177",
+    "name": "Richard Gleeson",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p178",
+    "name": "Lahiru Kumara",
+    "base": 0.5,
+    "country": "Sri Lanka",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p179",
+    "name": "Matt Henry",
+    "base": 0.75,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p180",
+    "name": "Luke Wood",
+    "base": 0.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p181",
+    "name": "Fareed Ahmad",
+    "base": 0.5,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p182",
+    "name": "Tymal Mills",
+    "base": 1.5,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p183",
+    "name": "Varun Aaron",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p184",
+    "name": "Riley Meredith",
+    "base": 1.0,
+    "country": "Australia",
+    "prevTeam": "MI",
+    "role": "Bowler"
+  },
+  {
+    "id": "p185",
+    "name": "Ben Dwarshuis",
+    "base": 0.5,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p186",
+    "name": "Chris Jordan",
+    "base": 1.5,
+    "country": "England",
+    "prevTeam": "MI",
+    "role": "Bowler"
+  },
+  {
+    "id": "p187",
+    "name": "Kyle Jamieson",
+    "base": 1.0,
+    "country": "New Zealand",
+    "prevTeam": "CSK",
+    "role": "Bowler"
+  },
+  {
+    "id": "p188",
+    "name": "Md Shoriful Islam",
+    "base": 0.5,
+    "country": "Bangladesh",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p189",
+    "name": "Siddharth Kaul",
+    "base": 0.5,
+    "country": "India",
+    "prevTeam": "RCB",
+    "role": "Bowler"
+  },
+  {
+    "id": "p190",
+    "name": "Ekant Sen",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p191",
+    "name": "Pukhraj Mann",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p192",
+    "name": "Akshat Raghuwanshi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p193",
+    "name": "Abhimanyu Easwaran",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p194",
+    "name": "Himmat Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p195",
+    "name": "Amandeep Khare",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p196",
+    "name": "Subhranshu Senapati",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "CSK",
+    "role": "Batsman"
+  },
+  {
+    "id": "p197",
+    "name": "Naushad Shaikh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p198",
+    "name": "Rithik Easwaran",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p199",
+    "name": "Rajat Dey",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p200",
+    "name": "Dhruv Shorey",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p201",
+    "name": "Nikhil Gangta",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p202",
+    "name": "Tanmay Mishra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p203",
+    "name": "Sudip Gharami",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p204",
+    "name": "Virat Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p205",
+    "name": "Swastik Chhikara",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p206",
+    "name": "Priyank Panchal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p207",
+    "name": "Dinesh Bana",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p208",
+    "name": "Salman Nizar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p209",
+    "name": "Sumeet Verma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p210",
+    "name": "Shashank Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p211",
+    "name": "Azim Kazi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p212",
+    "name": "Ansh Gosai",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p213",
+    "name": "Bhupen Lalwani",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p214",
+    "name": "Ankit Kumar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p215",
+    "name": "Chirag Gandhi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p216",
+    "name": "Prenelan Subrayen",
+    "base": 0.2,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p217",
+    "name": "Tanush Kotian",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p218",
+    "name": "Akash Sengupta",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p219",
+    "name": "Duan Jansen",
+    "base": 0.2,
+    "country": "South Africa",
+    "prevTeam": "MI",
+    "role": "Batsman"
+  },
+  {
+    "id": "p220",
+    "name": "Musheer Khan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p221",
+    "name": "Mani Sankar Mura Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p222",
+    "name": "Atharva Ankolekar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p223",
+    "name": "Pradosh Paul",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p224",
+    "name": "Rohit Rayudu",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p225",
+    "name": "Dev Lakra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p226",
+    "name": "Vishwanath Pratap Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p227",
+    "name": "Saumy Pandey",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p228",
+    "name": "Aradhya Shukla",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p229",
+    "name": "Mohit Rathee",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "PBKS",
+    "role": "Batsman"
+  },
+  {
+    "id": "p230",
+    "name": "Sanjay Pahal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p231",
+    "name": "Kaushik Maity",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p232",
+    "name": "Abhimanyusingh Rajput",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p233",
+    "name": "Ninad Rathva",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p234",
+    "name": "Shubham Singh Pundir",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p235",
+    "name": "Ashutosh Sharma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p236",
+    "name": "Baba Aparajith",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p237",
+    "name": "Divij Mehra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p238",
+    "name": "Jitender Pal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p239",
+    "name": "Ravi Chauhan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p240",
+    "name": "Swapnil Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "Batsman"
+  },
+  {
+    "id": "p241",
+    "name": "Benny Howell",
+    "base": 0.4,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p242",
+    "name": "Abid Mushtaq",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p243",
+    "name": "Aman Khan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p244",
+    "name": "Writtick Chatterjee",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p245",
+    "name": "Jake Fraser-Mcgurk",
+    "base": 0.2,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p246",
+    "name": "Shivalik Sharma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p247",
+    "name": "Shashank Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p248",
+    "name": "Utkarsh Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p249",
+    "name": "Jalaj Saxena",
+    "base": 0.4,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p250",
+    "name": "Suryansh Shedge",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p251",
+    "name": "Tanay Thyagarajann",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p252",
+    "name": "Vineet Dhankhar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p253",
+    "name": "Mohammad Kaif",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p254",
+    "name": "Nasir Lone",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p255",
+    "name": "Saurabh Kumar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p256",
+    "name": "Ansh Patel",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p257",
+    "name": "Anshul Kamboj",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p258",
+    "name": "Jass Inder Baidwan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p259",
+    "name": "Naman Dhir",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p260",
+    "name": "Manvanth Kumar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p261",
+    "name": "Sumit Kumar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p262",
+    "name": "Sairaj Patil",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p263",
+    "name": "Ravi Teja",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p264",
+    "name": "Mohit Redkar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p265",
+    "name": "Shubhang Hegde",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p266",
+    "name": "David Wiese",
+    "base": 1.0,
+    "country": "Namibia",
+    "prevTeam": "KKR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p267",
+    "name": "Saransh Jain",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p268",
+    "name": "Aniketh Reddy",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p269",
+    "name": "Mohd Arslan Khan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p270",
+    "name": "Rahul Buddhi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p271",
+    "name": "Atal Rai",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p272",
+    "name": "Vaisakh Chandran",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p273",
+    "name": "Akash Vashisht",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p274",
+    "name": "Murugan Abhishek",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p275",
+    "name": "Prerit Dutta",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p276",
+    "name": "P.A. Abdul",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p277",
+    "name": "Harsh Dubey",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p278",
+    "name": "Corbin Bosch",
+    "base": 0.3,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p279",
+    "name": "Ashwin Das",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p280",
+    "name": "Raj Chaudhary",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Batsman"
+  },
+  {
+    "id": "p281",
+    "name": "Aarya Desai",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "KKR",
+    "role": "Batsman"
+  },
+  {
+    "id": "p282",
+    "name": "Kamlesh Nagarkoti",
+    "base": 0.3,
+    "country": "India",
+    "prevTeam": "DC",
+    "role": "Batsman"
+  },
+  {
+    "id": "p283",
+    "name": "Avneesh Sudha",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p284",
+    "name": "Bipin Saurabh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p285",
+    "name": "L.R. Chethan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p286",
+    "name": "Nikhil Naik",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p287",
+    "name": "K.L. Shrijith",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p288",
+    "name": "William Salzmann",
+    "base": 0.2,
+    "country": "Australia",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p289",
+    "name": "Anmol Malhotra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p290",
+    "name": "Gourav Choudhary",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p291",
+    "name": "Avanish Rao Aravelly",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p292",
+    "name": "B.R. Sharath",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p293",
+    "name": "Shakir Gandhi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p294",
+    "name": "Sumit Ghadigaonkar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p295",
+    "name": "G. Ajitesh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p296",
+    "name": "Prasad Pawar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p297",
+    "name": "Mohit Ahlawat",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p298",
+    "name": "Mahesh Pithiya",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p299",
+    "name": "Nihal Ullal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p300",
+    "name": "Aditya Tare",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p301",
+    "name": "Bhagmender Lather",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p302",
+    "name": "Baba Indrajith",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p303",
+    "name": "Darshan Misal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p304",
+    "name": "Robin Minz",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p305",
+    "name": "Harvik Desai",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "WK-Batsman"
+  },
+  {
+    "id": "p306",
+    "name": "Abhilash Shetty",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p307",
+    "name": "Gourav Yadav",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p308",
+    "name": "Ottneil Baartman",
+    "base": 0.2,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p309",
+    "name": "Ravi Kumar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p310",
+    "name": "Basit Bashir",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p311",
+    "name": "Rakshan Readdi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p312",
+    "name": "Raj Limbani",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p313",
+    "name": "Akhin Sathar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p314",
+    "name": "Kwena Maphaka",
+    "base": 0.2,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p315",
+    "name": "Ashwani Kumar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p316",
+    "name": "Rahul Shukla",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p317",
+    "name": "Basil Thampi",
+    "base": 0.3,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p318",
+    "name": "Divesh Sharma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p319",
+    "name": "Devang Karamta",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p320",
+    "name": "Ashok Sharma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p321",
+    "name": "Manit Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p322",
+    "name": "Venkatesh Muralidhara",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p323",
+    "name": "Arpit Guleria",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "LSG",
+    "role": "Bowler"
+  },
+  {
+    "id": "p324",
+    "name": "Mujtaba Yousuf",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p325",
+    "name": "Mohammed Kaif",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p326",
+    "name": "Chris Wood",
+    "base": 0.2,
+    "country": "England",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p327",
+    "name": "Waseem Bashir",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p328",
+    "name": "William O'Rourke",
+    "base": 0.2,
+    "country": "New Zealand",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p329",
+    "name": "Mukhtar Hussain",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p330",
+    "name": "Mrinmoy Dutta",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p331",
+    "name": "Nitin Verma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p332",
+    "name": "Manish Reddy",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p333",
+    "name": "Monish Reddy",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p334",
+    "name": "Paul Van Meekeren",
+    "base": 0.2,
+    "country": "Netherland",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p335",
+    "name": "Kulwant Khejroliya",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "KKR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p336",
+    "name": "Shubham Kapse",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p337",
+    "name": "Lukman Hussain Meriwala",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p338",
+    "name": "Devendra Singh Bora",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p339",
+    "name": "Gurnoor Singh Brar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "PBKS",
+    "role": "Bowler"
+  },
+  {
+    "id": "p340",
+    "name": "Prithvi Raj Yarra",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p341",
+    "name": "Mohit Avasthi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p342",
+    "name": "Shamar Joseph",
+    "base": 0.2,
+    "country": "West Indies",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p343",
+    "name": "K.M Asif",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p344",
+    "name": "Sakib Hussain",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p345",
+    "name": "Sachin Bhosale",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p346",
+    "name": "Vishal Godara",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p347",
+    "name": "Saurabh Dubey",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p348",
+    "name": "Nandre Burger",
+    "base": 0.2,
+    "country": "South Africa",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p349",
+    "name": "Money Grewal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p350",
+    "name": "Lalit Yadav",
+    "base": 0.3,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p351",
+    "name": "Gurjapneet Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p352",
+    "name": "Shivam Sharma",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p353",
+    "name": "Shreyas Gurav",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p354",
+    "name": "Ganesh Chaudhary",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p355",
+    "name": "Jagadeesha Suchith",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p356",
+    "name": "Jhathavedh Subramanyan",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p357",
+    "name": "Bhuwan Rohilla",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p358",
+    "name": "Digvesh Singh",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p359",
+    "name": "Prince Choudhary",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p360",
+    "name": "K.C Cariappa",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "RR",
+    "role": "Bowler"
+  },
+  {
+    "id": "p361",
+    "name": "Jasmer Dhankhar",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p362",
+    "name": "Chintal Gandhi",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p363",
+    "name": "Mustaq Beg",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p364",
+    "name": "Izharulhuq Naveed",
+    "base": 0.3,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p365",
+    "name": "Shubham Agrawal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p366",
+    "name": "Pankaj Yadav",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p367",
+    "name": "B. Surya",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p368",
+    "name": "Raghav Goyal",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "MI",
+    "role": "Bowler"
+  },
+  {
+    "id": "p369",
+    "name": "Allah Ghazanfar",
+    "base": 0.2,
+    "country": "Afghanistan",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p370",
+    "name": "S Midhun",
+    "base": 0.3,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p371",
+    "name": "Vishu Kashyap",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  },
+  {
+    "id": "p372",
+    "name": "Yuvraj Chudasama",
+    "base": 0.2,
+    "country": "India",
+    "prevTeam": "",
+    "role": "Bowler"
+  }
+]
